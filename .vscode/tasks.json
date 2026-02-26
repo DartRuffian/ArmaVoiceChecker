@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Activate Environment",
+            "type": "shell",
+            "command": "source .venv/Scripts/activate",
+            "group": {
+                "kind": "build"
+            }
+        },
+        {
+            "label": "Deactivate Environment",
+            "type": "shell",
+            "command": "deactivate",
+            "group": {
+                "kind": "build"
+            }
+        },
+        {
+            "label": "Install Dependencies",
+            "type": "shell",
+            "command": "pip install -r requirements.txt",
+            "group": {
+                "kind": "build"
+            }
+        },
+        {
+            "label": "Export Dependencies to File",
+            "type": "shell",
+            "command": "pip freeze > requirements.txt",
+            "group": {
+                "kind": "build"
+            }
+        }
+    ]
+}
