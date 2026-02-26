@@ -1,2 +1,6 @@
 __pycache__
 *.pyc
+
+# Vanilla voice files
+missing_voice_files.txt
+Male01Eng
